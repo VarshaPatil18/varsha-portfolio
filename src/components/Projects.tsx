@@ -11,7 +11,6 @@ const accents: Record<Project['accent'], { glow: string; text: string; bar: stri
 }
 
 const visuals: Record<NonNullable<Project['visual']>, () => ReactNode> = {
-  trading: TradingVisual,
   chat: ChatVisual,
   player: PlayerVisual,
 }
@@ -107,52 +106,6 @@ function ProjectCard({ project: p, wide }: { project: Project; wide?: boolean })
 /* ---------- Illustrations (pure CSS/SVG, no images to maintain) ---------- */
 
 const windowCls = 'w-full max-w-md rounded-2xl border border-white/10 bg-ink/80 shadow-2xl shadow-black/60 backdrop-blur'
-
-function WindowBar({ title }: { title: string }) {
-  return (
-    <div className="flex items-center gap-1.5 border-b border-white/5 px-4 py-3">
-      <span className="size-2.5 rounded-full bg-white/10" />
-      <span className="size-2.5 rounded-full bg-white/10" />
-      <span className="size-2.5 rounded-full bg-white/10" />
-      <span className="ml-3 font-mono text-xs text-mist">{title}</span>
-    </div>
-  )
-}
-
-function TradingVisual() {
-  return (
-    <div className={windowCls}>
-      <WindowBar title="kite / dashboard" />
-      <div className="p-5">
-        <div className="flex gap-1.5 font-mono text-xs">
-          {['Watchlist', 'Holdings', 'Orders', 'Funds'].map((t, i) => (
-            <span key={t} className={`rounded-md px-2 py-1 ${i === 1 ? 'bg-violet/15 text-violet' : 'text-mist'}`}>
-              {t}
-            </span>
-          ))}
-        </div>
-        <div className="mt-4 space-y-2">
-          {[70, 52, 84].map((w, i) => (
-            <div key={i} className="flex items-center gap-3">
-              <span className="h-2 w-14 rounded bg-white/10" />
-              <span className="h-2 rounded bg-white/[0.06]" style={{ width: `${w}%` }} />
-            </div>
-          ))}
-        </div>
-        <svg viewBox="0 0 300 90" className="mt-4 w-full" aria-hidden>
-          <defs>
-            <linearGradient id="tg" x1="0" x2="0" y1="0" y2="1">
-              <stop offset="0" stopColor="#8b8fff" stopOpacity=".45" />
-              <stop offset="1" stopColor="#8b8fff" stopOpacity="0" />
-            </linearGradient>
-          </defs>
-          <path d="M0 70 L25 62 L50 66 L75 48 L100 54 L125 40 L150 44 L175 28 L200 34 L225 20 L250 26 L275 12 L300 16 L300 90 L0 90Z" fill="url(#tg)" />
-          <path d="M0 70 L25 62 L50 66 L75 48 L100 54 L125 40 L150 44 L175 28 L200 34 L225 20 L250 26 L275 12 L300 16" fill="none" stroke="#8b8fff" strokeWidth="2" />
-        </svg>
-      </div>
-    </div>
-  )
-}
 
 function ChatVisual() {
   return (

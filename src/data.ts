@@ -47,7 +47,7 @@ export type Project = {
   /** Screenshot in public/projects (without extension). Projects without one show an illustration. */
   image?: string
   /** Which illustration to draw when there is no screenshot. */
-  visual?: 'trading' | 'chat' | 'player'
+  visual?: 'chat' | 'player'
 }
 
 export const projects: Project[] = [
@@ -87,14 +87,15 @@ export const projects: Project[] = [
     image: 'confiqo',
   },
   {
-    title: 'Full-Stack Trading Platform',
+    title: 'MockStreet',
     kicker: 'MERN · Fintech',
     description:
-      'Zerodha-inspired trading and portfolio dashboard with watchlists, holdings and buy/sell orders. REST APIs in Node and Express for orders and transaction history, MongoDB schemas, JWT auth and Git-based CI/CD on AWS Amplify.',
-    tags: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT', 'AWS Amplify'],
+      'Practise trading Indian stocks with ₹1,00,000 of pretend money and simulated prices. Market and limit orders, holdings and live profit and loss, with database transactions so the same money can never be spent twice. Rebuilt from my earlier Zerodha clone.',
+    tags: ['React 19', 'Node.js', 'Express', 'MongoDB', 'JWT', 'GitHub Actions', 'Vercel'],
     github: 'https://github.com/VarshaPatil18/zerodha-clone',
+    live: 'https://mockstreet.vercel.app',
     accent: 'violet',
-    visual: 'trading',
+    image: 'mockstreet',
   },
   {
     title: 'Nexus AI — Co-Working Spaces',
