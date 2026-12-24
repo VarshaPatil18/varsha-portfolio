@@ -21,7 +21,7 @@ export const profile = {
 export const stats = [
   { value: '8.34', label: 'CGPA' },
   { value: '2', label: 'Internships' },
-  { value: '7', label: 'Projects shipped' },
+  { value: '8', label: 'Projects shipped' },
   { value: '1st', label: 'Promethean 2025' },
 ]
 
@@ -63,6 +63,16 @@ export const projects: Project[] = [
     accent: 'amber',
     featured: true,
     image: 'evently',
+  },
+  {
+    title: 'ClubSync',
+    kicker: 'MERN · Campus events',
+    description:
+      'Event platform for college clubs. Students register and get a signed QR pass, and coordinators scan it at the door, even offline. Seats can never be oversold, and only students who attended get certificates, which anyone can verify online.',
+    tags: ['React 19', 'Node.js', 'Express', 'MongoDB', 'QR check-in', 'GitHub Actions'],
+    live: 'https://clubsync-bvrit.vercel.app',
+    accent: 'teal',
+    image: 'clubsync',
   },
   {
     title: 'PriceSense AI',
@@ -109,15 +119,6 @@ export const projects: Project[] = [
     image: 'coworking',
   },
   {
-    title: 'IndiAgent',
-    kicker: 'Hackathon · AI workforce for MSMEs',
-    description:
-      'WhatsApp-first "AI employees" for Indian small businesses. I owned the backend, LLM orchestration and infrastructure: FastAPI middleware and n8n workflows that route requests to Gemini-powered multi-agent branches.',
-    tags: ['Python', 'FastAPI', 'n8n', 'Gemini', 'React'],
-    accent: 'amber',
-    visual: 'chat',
-  },
-  {
     title: 'Spotify Clone',
     kicker: 'Frontend craft',
     description:
@@ -126,6 +127,15 @@ export const projects: Project[] = [
     github: 'https://github.com/VarshaPatil18/spotify_clone',
     accent: 'rose',
     visual: 'player',
+  },
+  {
+    title: 'IndiAgent',
+    kicker: 'Hackathon · AI workforce for MSMEs',
+    description:
+      'WhatsApp-first "AI employees" for Indian small businesses. I owned the backend, LLM orchestration and infrastructure: FastAPI middleware and n8n workflows that route requests to Gemini-powered multi-agent branches.',
+    tags: ['Python', 'FastAPI', 'n8n', 'Gemini', 'React'],
+    accent: 'amber',
+    visual: 'chat',
   },
 ]
 
